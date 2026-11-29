@@ -345,6 +345,14 @@ def _podcast_page():
                 "alt": "《諸神的聯邦》單集封面",
                 "spotify": None,
             },
+            "ep03": {
+                "title_tr": "第三期 · 軸心的倒流", "title_si": "第三期 · 轴心的倒流",
+                "desc_tr": "當我們終於有了爬的技術，洞口的光會不會只是另一堆更精緻的影子？",
+                "desc_si": "当我们终于有了爬的技术，洞口的光会不会只是另一堆更精致的影子？",
+                "cover": "assets/03_轴心的倒流.jpg",
+                "alt": "《軸心的倒流》單集封面",
+                "spotify": None,
+            },
         }
         _ep_duration = {}
         for _ep_name, _ep_meta_item in _ep_meta.items():
@@ -1649,6 +1657,8 @@ for _bn, _fp2, _pd in _eps:
                  "以長文《矽基神殿的隱喻·代號的神學》為底稿：神話命名如何成為機器的止痛藥。"),
         "ep02": ("第二期 · 諸神的聯邦",
                  "三神从废墟站起，却没有替它们做决定的人——联邦没有牧师，这是代价而非缺陷。"),
+        "ep03": ("第三期 · 軸心的倒流",
+                 "當我們終於有了爬的技術，洞口的光會不會只是另一堆更精緻的影子？"),
     }
     _ep_title, _ep_desc = _ep_titles.get(_bn, (_bn.upper() if _bn.isascii() else _bn, ""))
     _feed += ['<item>',
