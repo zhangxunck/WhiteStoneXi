@@ -24,15 +24,25 @@ def get_token():
         raise RuntimeError("Pocket Casts token 获取失败（过期且 .env 无凭证）")
 
 def fetch_starred():
-    tok = get_token()
-    req = urllib.request.Request(
-        "https://api.pocketcasts.com/user/starred",
-        data=json.dumps({"v": 1}).encode(),
-        headers={"Content-Type": "application/json", "Authorization": f"Bearer {tok}"}
-    )
-    with urllib.request.urlopen(req) as resp:
-        data = json.loads(resp.read().decode())
-    eps = [e for e in data.get("episodes", []) if not e.get("isDeleted")]
+    """2026-11-29 修复：改读 pc_full.json（nightly 已 harvest），不再直连 API。
+    API 只返 11 条（is_deleted 过滤），pc_full.json 有全量 178 条加星。
+    页面展示全部加星，已删单集标记 isDeleted=True → build_data 仍可展示。"""
+    src = os.path.expanduser("~/.hermes/skills/podcast-notes/state/pc_full.json")
+    if not os.path.exists(src):
+        raise RuntimeError(f"pc_full.json 不存在：{src}")
+    data = json.load(open(src, encoding="utf-8"))
+    eps = []
+    for e in data.get("episodes", []):
+        if not e.get("starred"):
+            continue
+        eps.append({
+            "title": e.get("title", ""),
+            "podcastTitle": e.get("podcast_title", ""),
+            "published": e.get("published", ""),
+            "duration": e.get("duration", 0),
+            "url": e.get("audio_url", ""),
+            "isDeleted": e.get("is_deleted", False),
+        })
     return eps
 
 def get_category(pod_title):
