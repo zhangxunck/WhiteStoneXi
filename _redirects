@@ -1,0 +1,5 @@
+# 404 死链修复：06/09 早期以繁体文件名发布，后 build 统一为简体实页。
+# 繁体旧 URL 301 -> 简体实页（GitHub Pages _redirects 语法）
+/articles/脫軌之後_誰在看著脫軌.html  /articles/脱轨之后_谁在看着脱轨.html 301
+/articles/脫軌之後_誰在看着脫軌.html  /articles/脱轨之后_谁在看着脱轨.html 301
+/articles/脫軌之後_誰負責.html         /articles/脱轨之后_谁负责.html 301
