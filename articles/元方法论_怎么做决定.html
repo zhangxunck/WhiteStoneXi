@@ -9,7 +9,7 @@
 <link rel="icon" type="image/svg+xml" href="../assets/v32/v32_logo_xi_white.svg?v=1790580668">
 <link rel="stylesheet" href="../assets/style.css?v=1795621766">
 </head>
-<body class="">
+<body class="has-parallel">
 
 <header class="site-header">
   <div class="site-title">
@@ -32,7 +32,7 @@
 
   </div>
 
-  <div class="para-tabs" role="tablist"><button type="button" class="on" data-view="zh">中文</button><button type="button" data-view="en">English</button></div>
+  <div class="para-tabs" role="tablist"><button type="button" class="on" data-view="zh">中文</button><button type="button" data-view="en">English</button><button type="button" data-view="duo">對照</button></div>
   <div class="para-toolbar"><button class="para-toggle" type="button"><span class="opt on" data-v="tr">繁體</span><span class="sep">／</span><span class="opt" data-v="si">簡體</span></button></div>
   <div class="parallel-body">
     <div class="para-sec para-col-zh"><div class="zh-tr"><h2 id="_1">元方法論：怎麼做決定</h2>
@@ -43,7 +43,11 @@
 <p>方法太多,哪個才算數?</p>
 <p>規矩立了一堆,為什麼還翻車?因為規矩是散的,沒有一根線把它們穿起來。元方法論就是這根線:它不規定任何具體內容,只規定怎麼做決定。</p>
 <p>這篇文章寫的是做決定的方法。每條原則後面,跟著一個具體的例子。</p>
-<p>做決定就五步:想清楚,說明白,記下來,認真做,回頭看。</p></div></div><div class="para-sec para-col-zh"><div class="zh-tr"><h2 id="why">Why:為什麼需要一套做決定的方法?</h2>
+<p>做決定就五步:想清楚,說明白,記下來,認真做,回頭看。</p></div></div><div class="para-sec-en para-col-en"><h2 id="meta-method-how-to-make-a-decision">Meta-Method: How to Make a Decision</h2>
+<p>Too many methods; which one counts?</p>
+<p>You wrote down a pile of rules, and it still goes off the rails — because the rules are loose, with no single thread tying them together. The meta-method is that thread: it prescribes no specific content, only how to make a decision.</p>
+<p>This piece is about the method of deciding. After each principle there is a concrete example.</p>
+<p>Deciding takes five steps: think it through, say it plainly, write it down, do it properly, look back.</p></div><div class="para-sec para-col-zh"><div class="zh-tr"><h2 id="why">Why:為什麼需要一套做決定的方法?</h2>
 <p>缺的不是規矩,是穿起規矩的線。</p>
 <p>規矩寫在紙上,任務從沒跑過。同一個問題反覆修,修好了又壞。機制轉得歡,本體沒幹。</p>
 <p>機制不能代替本體。</p>
@@ -51,7 +55,11 @@
 <p>缺的不是規矩,是穿起規矩的線。</p>
 <p>規矩寫在紙上,任務從沒跑過。同一個問題反覆修,修好了又壞。機制轉得歡,本體沒幹。</p>
 <p>機制不能代替本體。</p>
-<p>一次決定要過八道關:真需求、去多餘、定真理、防失敗、保隱私、選位置、借工具、轉循環。八條各管一件事,合起來覆蓋一次決定的全程。這八條是從做決定的實踐裡篩出來的——先是拿來給架構打分,用著順手,才發現它們管的不只是架構,是一次決定的全程。是不是正好八條、有沒有第九條,還在驗證。這是 v2,不是定稿。</p></div></div><div class="para-sec para-col-zh"><div class="zh-tr"><h2 id="how">How:八條原則,按使用順序</h2>
+<p>一次決定要過八道關:真需求、去多餘、定真理、防失敗、保隱私、選位置、借工具、轉循環。八條各管一件事,合起來覆蓋一次決定的全程。這八條是從做決定的實踐裡篩出來的——先是拿來給架構打分,用著順手,才發現它們管的不只是架構,是一次決定的全程。是不是正好八條、有沒有第九條,還在驗證。這是 v2,不是定稿。</p></div></div><div class="para-sec-en para-col-en"><h2 id="why-why-a-method-for-deciding">Why: why a method for deciding?</h2>
+<p>What is missing is not the rules, but the thread that ties them together.</p>
+<p>Rules written on paper, tasks never actually run. The same problem fixed over and over — fixed, then broken again. The mechanism hums along; the thing itself never gets done.</p>
+<p>The mechanism cannot stand in for the thing.</p>
+<p>A single decision passes eight gates: the true need, cut the surplus, fix the truth, guard against failure, protect privacy, choose the place, borrow the tools, turn the loop. Each of the eight governs one thing; together they cover a whole decision from start to finish. These eight were screened out from the practice of deciding — first used to score an architecture, and only while using them did I find they govern not just an architecture but the entire course of a decision. Whether it is exactly eight, whether there is a ninth, is still being verified. This is v2, not the final version.</p></div><div class="para-sec para-col-zh"><div class="zh-tr"><h2 id="how">How:八條原則,按使用順序</h2>
 <p>按這個順序用。前三條是「想」,中間三條是「約束」,後兩條是「做」。</p>
 <p>五步是順序,八條是標準。想清楚,是回到真需求;說明白,是把決定說到別人能照著做;記下來,是給決定一個唯一的家;認真做,是按約束把事做成;回頭看,是驗效果、改方法。八條是每一步都要過的檢查:想清楚靠第一性、剃刀;記下來靠 SSOT(Single Source of Truth,單一事實來源);認真做靠安全冗餘、隱私保護、本地優先、Unix(小工具哲學);回頭看靠 PDCA(Plan、Do、Check、Act,計劃、執行、檢查、行動)。</p>
 <p>每條原則後面附了出處,標明它支撐哪一部分。引用的經典,都是借來的思想源頭。類比和例證只出現在正文裡,不進出處。</p>
@@ -123,7 +131,43 @@
 <p>工具找好了,接下來是轉起來,並且回頭看。Plan、Do、Check、Act,轉起來再驗,不是一次性立規矩。Check 必須由做事的人之外的人來做。1665 年 Oldenburg 首創編輯預審,就是這個意思:審稿的不是作者本人。循環必須能向上糾正,不只驗執行,也驗 Plan 本身。《貞觀政要》裡魏徵屢諫太宗,太宗稱「爾諫正我數百條」——糾正要能往上走。輸入必須真實,否則驗的是假數。證據來了,認,不辯;認了,還要改。循環需要鐘錶,到點必轉。節氣是更老的鐘錶,到點必轉;敏捷的迭代也是這個意思。方法需要主人,每一步都有人負責。</p>
 <p>Check 發現反覆失敗時,Act 的意思是換架構、向外找成熟方案,不是繼續打補丁。Check 要制度化。重大判斷先寫明先驗(貝葉斯更新),遇新證據則更新判斷,並留痕。判斷可以錯,先驗必須明。</p>
 <p>一個方法用了一個月,回頭看:哪些決定做對了,哪些又翻車了。翻車的是方法的問題,還是執行的問題?分清楚了,再改方法。改完再用一個月,再回頭看。</p>
-<p>來源:Shewhart 三步,Deming 擴為四步,PDCA 措辭系 1951 年在日本定型。輸入誠實:《中庸》第 20 章「誠者,天之道也」。認比辯:《論語》「過則勿憚改」「不貳過」。分工:柏拉圖《理想國》卷二;斯密《國富論》(1776)製針廠。</p></div></div><div class="para-sec para-col-zh"><div class="zh-tr"><h2 id="what">What:一次決定,八個鏡面</h2>
+<p>來源:Shewhart 三步,Deming 擴為四步,PDCA 措辭系 1951 年在日本定型。輸入誠實:《中庸》第 20 章「誠者,天之道也」。認比辯:《論語》「過則勿憚改」「不貳過」。分工:柏拉圖《理想國》卷二;斯密《國富論》(1776)製針廠。</p></div></div><div class="para-sec-en para-col-en"><h2 id="how-eight-principles-in-order-of-use">How: eight principles, in order of use</h2>
+<p>Use them in this order. The first three are "think," the middle three are "constrain," the last two are "do."</p>
+<p>The five steps are the sequence; the eight are the standard. Think it through is returning to the true need; say it plainly is stating the decision so others can act on it; write it down is giving the decision a single home; do it properly is seeing it through under the constraints; look back is testing the effect and correcting the method. The eight are the checks every step must pass: thinking it through rests on first principles and the razor; writing it down rests on SSOT (Single Source of Truth); doing it properly rests on safety redundancy, privacy protection, local-first, and the Unix (small-tools) philosophy; looking back rests on PDCA (Plan, Do, Check, Act).</p>
+<p>Each principle has a source noted, marking which part it supports. The classics cited are borrowed wells of thought. Analogies and illustrations appear only in the body, not in the source notes.</p>
+<h3 id="1-first-principles">1. First principles</h3>
+<p>Return to the true need; do not be carried away by the surface. Keep asking "anything else?" until the next step would only split an existing entry, not add new content — that is first principles. The test is MECE (Mutually Exclusive, Collectively Exhaustive) run twice: the mutual-exclusion check, the exhaustiveness check. Do not reinvent from zero; borrow the best, then trace it back and verify.</p>
+<p>List what is to be done, and ask yourself "anything else?" three times. The first pass recalls what is obvious; the second, what is easy to miss; when the third brings nothing, the list is complete.</p>
+<p>Source: Aristotle, <em>Metaphysics</em> A.1 — wisdom deals with first causes and principles; <em>Xunzi</em>, "Exhortation to Learning" — "borrowing from things"; Minto, <em>The Pyramid Principle</em> (1987) — MECE. The name for the person you ask everything of comes later, borrowed from Socrates' <em>Theaetetus</em> midwifery; the practice itself was wrenched out by being asked.</p>
+<h3 id="2-the-razor">2. The razor</h3>
+<p>After returning to the true need, the next step is to cut the surplus. Cut surplus entities; keep none of the redundant. If it can improve itself, you do not need a new one. When the same class of problem has been patched yet keeps recurring, flip the preset — stop patching, go outward for a mature solution. Context, advice, solution: not one sentence can be spared. A decision that cannot be stated clearly will surely warp in execution.</p>
+<p>When things are a mess, first tidy the shelf you have; do not rush to buy a new shelf. But the same fault, fixed three times and still broken, stop fixing it — change your thinking.</p>
+<p>Source: Occam — do not multiply entities (the popular Latin phrasing is not his own words). To state it plainly: Tim Peters, <em>The Zen of Python</em> (1999) — "explicit is better than implicit."</p>
+<h3 id="3-ssot">3. SSOT</h3>
+<p>After cutting to only what is necessary, you still must give it a home. Every thing has exactly one home that can move forward. PDCA needs memory; writing it down is the loop's memory. Write it down over time — the <em>Spring and Autumn Annals</em> are chronicles, which is the point, so it can be looked up. After borrowing many viewpoints, look at the whole together: SSOT governs where the truth lives; integration governs what it is assembled into. Assembling means bringing each party's account together; the blind men and the elephant is exactly this — see one part and you cannot see the whole elephant.</p>
+<p>A family's schedule has exactly one calendar that counts. Two calendars, and they will fight. A draft has exactly one final file.</p>
+<p>Source: Hunt &amp; Thomas, <em>The Pragmatic Programmer</em> (1999) — each piece of knowledge has one authoritative statement.</p>
+<h3 id="4-safety-redundancy">4. Safety redundancy</h3>
+<p>With the home set, still ask: what if this home collapses? No single point of failure. For anything important, there must be a backup — a second person who can take over, a second system that can hold. No backup is a single point of failure.</p>
+<p>One key; there must be a spare. The spare key is not surplus; it is design.</p>
+<p>Source: Shannon, <em>A Mathematical Theory of Communication</em> (1948) — use redundancy against noise. In engineering, redundancy is a backup.</p>
+<h3 id="5-privacy-protection">5. Privacy protection</h3>
+<p>Not collapsing is not enough; ask: who should not be allowed in? Minimum necessary; what should not go to the cloud, does not. Privacy you handle is processed once used; keep no "just in case" copy. A promise is not enough; it must be a mechanism. Do different things in different places; a fault in one place must not drag down another. The public identity and the private one are kept apart; work and life are kept apart.</p>
+<p>The work mailbox and the personal mailbox are separate. Not because it is a hassle, but because a fault in one leaves the other untouched.</p>
+<p>Source: Warren &amp; Brandeis, <em>The Right to Privacy</em> (1890) — "the right to be alone." Saltzer &amp; Schroeder, <em>The Protection of Information in Computer Systems</em> (1975) — the principle of least privilege.</p>
+<h3 id="6-local-first">6. Local-first</h3>
+<p>The door is locked; still ask: who holds the thing? No critical capability is placed in someone else's hands. What matters is kept in your own; what you can manage yourself is not handed to another to manage. Your own data, you manage.</p>
+<p>Books and notes go on your own shelf, not only on someone else's platform. The platform can be changed; the shelf must not be lost.</p>
+<p>Source: Ink &amp; Switch, <em>Local-First Software</em> (2019) — you own your data. Schumacher, <em>Small Is Beautiful</em> (1973) — the local and the autonomous.</p>
+<h3 id="7-the-unix-philosophy">7. The Unix philosophy</h3>
+<p>The thing is in your hands; what tools do you use it with? Unix is an operating system; its philosophy: one tool does one thing well, and they are combined. For organizing work, first find the mature tools in that field; do not build from scratch. A mature solution is a borrowed tool — you borrow more than the idea.</p>
+<p>To organize a thousand photos, first find an existing photo manager; do not write your own.</p>
+<p>Source: McIlroy, <em>UNIX Time-Sharing System: Forward</em> (1978) — "make each program do one thing well"; Raymond, <em>The Art of Unix Programming</em> (2003).</p>
+<h3 id="8-pdca">8. PDCA</h3>
+<p>The tools are found; next is to set the loop turning and to look back. Plan, Do, Check, Act — turn it, then verify; not rules set once. Check must be done by someone other than the person doing the work. In 1665 Oldenburg first instituted editorial pre-review, which is the point: the reviewer is not the author. The loop must be able to correct upward, not only test execution but the Plan itself. In the <em>Zhenguan Treatise</em>, Wei Zhi remonstrated with Taizong repeatedly, and Taizong said "your remonstrance has corrected me by the hundreds" — correction must be able to go up. The input must be true, or you are verifying false data. When evidence arrives, accept it, do not argue; having accepted, still correct. The loop needs a clock; it must turn when the hour comes. The solar terms are an older clock; agile iteration means the same. The method needs a master; every step has an owner.</p>
+<p>When Check finds repeated failure, Act means change the architecture, go outward for a mature solution — not keep patching. Check must be institutionalized. For major judgments, write down the prior first (Bayesian updating); when new evidence arrives, update the judgment, and leave a trace. The judgment may be wrong; the prior must be stated.</p>
+<p>Use a method for a month, then look back: which decisions were right, which went off the rails? Is the failure in the method or in the execution? Sort that out, then change the method. Use it another month, look back again.</p>
+<p>Source: Shewhart's three steps, Deming expanded to four; the PDCA wording was fixed in Japan in 1951. Honest input: the <em>Doctrine of the Mean</em>, ch. 20 — "sincerity is the way of heaven." Accepting over arguing: the <em>Analects</em> — "when you see an error, do not fear to correct it," "do not repeat the same mistake." Division of labor: Plato, <em>Republic</em> book II; Smith, <em>The Wealth of Nations</em> (1776), the pin factory.</p></div><div class="para-sec para-col-zh"><div class="zh-tr"><h2 id="what">What:一次決定,八個鏡面</h2>
 <p>八條原則是分開講的,實際決定是一起用的。下面拿一個決定走一遍。</p>
 <p>要不要換一個筆記工具。一次決定,八個鏡面:</p>
 <p>第一性:真需求是記下來並找到,不是最新的功能。先問:現在的工具到底缺什麼?</p>
@@ -149,7 +193,20 @@
 <p>PDCA:用一個月,回頭看好不好用。不好用,再換;好用,就留下來。</p>
 <h3 id="_1">這篇文章自己也是例子</h3>
 <p>這篇文章的改動過程,就是方法的證明。初稿是一份清單,條目平鋪,沒有主線。改寫時發現,它違反了自己的方法:沒有主線,是清單不是論證;出處混在一起,沒有分開;沒有例子。</p>
-<p>按方法重寫了一遍:想清楚,說明白,記下來,認真做,回頭看。這篇文章寫方法,也用方法寫自己——而方法本身,就是借來的。</p></div></div><div class="para-sec para-col-zh"><div class="zh-tr"><h2 id="_1">本身能檢驗</h2>
+<p>按方法重寫了一遍:想清楚,說明白,記下來,認真做,回頭看。這篇文章寫方法,也用方法寫自己——而方法本身,就是借來的。</p></div></div><div class="para-sec-en para-col-en"><h2 id="what-one-decision-eight-mirrors">What: one decision, eight mirrors</h2>
+<p>The eight principles are taught apart; a real decision uses them together. Here is one decision run through.</p>
+<p>Whether to switch note-taking tools. One decision, eight mirrors:</p>
+<p>First principles: the true need is to write things down and find them, not the newest feature. Ask first: what does the current tool actually lack?</p>
+<p>The razor: first organize what you have. What is messy is not the tool but the way you file things. Switching is the last step.</p>
+<p>SSOT: notes have only one home. Before switching, decide where the new home is and how to move the old one.</p>
+<p>Safety redundancy: export a backup. Do not get locked into one platform you cannot leave.</p>
+<p>Privacy protection: notes are private. Do not hand your privacy to an unneeded cloud for one feature.</p>
+<p>Local-first: your notes, you manage. The platform can change; the notes must not be lost.</p>
+<p>Unix: find a mature tool; do not build your own.</p>
+<p>PDCA: use it for a month, look back. If it is not good, switch; if it is, keep it.</p>
+<h3 id="this-piece-is-itself-an-example">This piece is itself an example</h3>
+<p>The editing of this piece is the method's proof. The first draft was a list — items laid flat, no through-line. Rewriting it, I found it violated its own method: no through-line, a list not an argument; sources mixed together, not separated; no examples.</p>
+<p>I rewrote it by the method: think it through, say it plainly, write it down, do it properly, look back. This piece writes the method, and uses the method to write itself — and the method itself is borrowed.</p></div><div class="para-sec para-col-zh"><div class="zh-tr"><h2 id="_1">本身能檢驗</h2>
 <p>這篇文章禁得起自己的方法檢驗:</p>
 <ul>
 <li>正文是我們的做法,出處是借來的思想源頭。兩層分開,不混。</li>
@@ -167,7 +224,16 @@
 <li>引文逐字核對,無確切出處的,標待核,不編造。</li>
 <li>齊了的標準:再往下是拆分現有條目,不是新內容。</li>
 <li>八條作為一套,是我們的綜合;每一條,各有出處。方法的力量不在引經據典,在邏輯本身。</li>
-</ul></div></div><div class="para-sec para-col-zh"><div class="zh-tr"><h2 id="_1">方法的邊界</h2>
+</ul></div></div><div class="para-sec-en para-col-en"><h2 id="it-can-be-checked">It can be checked</h2>
+<p>This piece survives its own method's check:</p>
+<ul>
+<li>The body is what we do; the sources are the borrowed wells of thought. The two layers are kept apart, not mixed.</li>
+<li>Every source marks the part it supports; no name hangs empty.</li>
+<li>Analogies are labeled analogies, not passed off as the method's text.</li>
+<li>Quotations checked word for word; those without a firm source are marked "to be verified," not invented.</li>
+<li>The standard for "complete": the next step would split an existing entry, not add new content.</li>
+<li>The eight as a set are our synthesis; each has its own source. The method's power is not in citing classics but in the logic itself.</li>
+</ul></div><div class="para-sec para-col-zh"><div class="zh-tr"><h2 id="_1">方法的邊界</h2>
 <p>方法管不了價值衝突。它能把決定做清楚,不能替你做決定。這八條本身也是一種價值選擇——隱私、自主、簡潔不是中立的,是我們選的。方法不替你選價值,但它把價值擺在檯面上。</p>
 <p>方法管不了判斷本身。判斷也可以驗證,但驗證之後還是要有人拍板。</p>
 <p>方法是工具,不是教條。方法礙事時,方法讓位於判斷。</p>
@@ -177,9 +243,15 @@
 <p>方法管不了判斷本身。判斷也可以驗證,但驗證之後還是要有人拍板。</p>
 <p>方法是工具,不是教條。方法礙事時,方法讓位於判斷。</p>
 <p>邏輯自己就是力量。方法不用靠權威、不用靠外部強制——邏輯通了,它自己就有力量。</p>
-<p>你的方法,禁得起自己的方法檢驗嗎?</p></div></div><div class="para-sec para-col-zh"><div class="zh-tr"><h2 id="_1">版本</h2>
+<p>你的方法,禁得起自己的方法檢驗嗎?</p></div></div><div class="para-sec-en para-col-en"><h2 id="the-limits-of-the-method">The limits of the method</h2>
+<p>The method cannot settle value conflicts. It can make a decision clear; it cannot make it for you. These eight are themselves a value choice — privacy, autonomy, simplicity are not neutral; we chose them. The method will not choose values for you, but it puts them on the table.</p>
+<p>The method cannot settle the judgment itself. A judgment can also be tested, but after the test someone must still decide.</p>
+<p>The method is a tool, not a dogma. When the method gets in the way, judgment outranks the method.</p>
+<p>Logic is itself the force. The method needs no authority, no external coercion — when the logic holds, it has force on its own.</p>
+<p>Does your method survive the check of your own method?</p></div><div class="para-sec para-col-zh"><div class="zh-tr"><h2 id="_1">版本</h2>
 <p>本文 2026-10-19 初版,2026-10-27 重寫(v2)。改動:結構換 Why–How–What;骨架換八條原則;來源按原則附註,類比與來源分開;加五步為全篇節奏;加方法的邊界與自指一節;加參考文獻;Unix 出處補齊(McIlroy 1978、Raymond 2003);自指點明借;邊界補價值立場。方法有版本,改動留痕,舊版保留。</p></div><div class="zh-si"><h2 id="_1">版本</h2>
-<p>本文 2026-10-19 初版,2026-10-27 重寫(v2)。改動:結構換 Why–How–What;骨架換八條原則;來源按原則附注,類比與來源分開;加五步為全篇節奏;加方法的邊界與自指一節;加參考文獻;Unix 出處補齊(McIlroy 1978、Raymond 2003);自指點明借;邊界補價值立場。方法有版本,改動留痕,舊版保留。</p></div></div><div class="para-sec para-col-zh"><div class="zh-tr"><h2 id="_1">參考文獻</h2>
+<p>本文 2026-10-19 初版,2026-10-27 重寫(v2)。改動:結構換 Why–How–What;骨架換八條原則;來源按原則附注,類比與來源分開;加五步為全篇節奏;加方法的邊界與自指一節;加參考文獻;Unix 出處補齊(McIlroy 1978、Raymond 2003);自指點明借;邊界補價值立場。方法有版本,改動留痕,舊版保留。</p></div></div><div class="para-sec-en para-col-en"><h2 id="version">Version</h2>
+<p>This piece: first version 2026-10-19, rewritten 2026-10-27 (v2). Changes: structure moved to Why–How–What; skeleton swapped to the eight principles; sources noted per principle, separated from analogies; the five steps added as the through-line rhythm; a section on the method's limits and on self-reference added; references added; Unix sources completed (McIlroy 1978, Raymond 2003); the borrowing made explicit; the boundary given a value stance. The method has versions; changes are traced; the old version is kept.</p></div><div class="para-sec para-col-zh"><div class="zh-tr"><h2 id="_1">參考文獻</h2>
 <p>只列正文實際引用、已核實的源頭。類比和例證不進此列,見正文。</p>
 <ul>
 <li>亞裡士多德《形而上學》A.1</li>
@@ -227,7 +299,31 @@
 <li>斯密《國富論》(1776)</li>
 </ul>
 <p>相關長文:《<a href="硅基神殿的隐喻_代号的神学.html">代號的神學</a>》(命名即 SSOT)、《<a href="硅基神殿的隐喻_诸神的联邦.html">諸神的聯邦</a>》(神話 lens,整合)。</p>
-<p>相關快軌:《<a href="脱轨之后_谁负责.html">脫軌之後,誰負責?</a>》(責任/判斷,輸入誠實/認比辯)。</p></div></div>
+<p>相關快軌:《<a href="脱轨之后_谁负责.html">脫軌之後,誰負責?</a>》(責任/判斷,輸入誠實/認比辯)。</p></div></div><div class="para-sec-en para-col-en"><h2 id="references">References</h2>
+<p>Only the sources actually cited in the body and verified. Analogies and illustrations are not listed here; see the body.</p>
+<ul>
+<li>Aristotle, <em>Metaphysics</em> A.1</li>
+<li><em>Xunzi</em>, "Exhortation to Learning"</li>
+<li>Socrates, <em>Theaetetus</em></li>
+<li>Minto, <em>The Pyramid Principle</em> (1987)</li>
+<li>Occam (the razor principle; the popular Latin phrasing is not his own words)</li>
+<li>Tim Peters, <em>The Zen of Python</em> (1999)</li>
+<li>Hunt &amp; Thomas, <em>The Pragmatic Programmer</em> (1999)</li>
+<li>Shannon, <em>A Mathematical Theory of Communication</em> (1948)</li>
+<li>Warren &amp; Brandeis, <em>The Right to Privacy</em> (1890)</li>
+<li>Saltzer &amp; Schroeder, <em>The Protection of Information in Computer Systems</em> (1975)</li>
+<li>Ink &amp; Switch, <em>Local-First Software</em> (2019)</li>
+<li>Schumacher, <em>Small Is Beautiful</em> (1973)</li>
+<li>McIlroy, <em>UNIX Time-Sharing System: Forward</em> (1978)</li>
+<li>Raymond, <em>The Art of Unix Programming</em> (2003)</li>
+<li>Shewhart; Deming (PDCA; wording fixed in Japan 1951)</li>
+<li>The <em>Doctrine of the Mean</em>, ch. 20</li>
+<li>The <em>Analects</em></li>
+<li>Plato, <em>Republic</em> book II</li>
+<li>Smith, <em>The Wealth of Nations</em> (1776)</li>
+</ul>
+<p>Related long-form: 《The Theology of Codenames》 (naming is SSOT), 《The Federal Union of the Gods》 (the mythic lens, integration).</p>
+<p>Related quick-track: 《After Derailing, Who Is Responsible?》 (responsibility / judgment; honest input; accepting over arguing).</p></div>
   </div>
 
   

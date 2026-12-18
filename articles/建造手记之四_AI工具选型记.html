@@ -9,7 +9,7 @@
 <link rel="icon" type="image/svg+xml" href="../assets/v32/v32_logo_xi_white.svg?v=1790580668">
 <link rel="stylesheet" href="../assets/style.css?v=1795621766">
 </head>
-<body class="">
+<body class="has-parallel">
 
 <header class="site-header">
   <div class="site-title">
@@ -32,7 +32,7 @@
 
   </div>
 
-  <div class="para-tabs" role="tablist"><button type="button" class="on" data-view="zh">中文</button><button type="button" data-view="en">English</button></div>
+  <div class="para-tabs" role="tablist"><button type="button" class="on" data-view="zh">中文</button><button type="button" data-view="en">English</button><button type="button" data-view="duo">對照</button></div>
   <div class="para-toolbar"><button class="para-toggle" type="button"><span class="opt on" data-v="tr">繁體</span><span class="sep">／</span><span class="opt" data-v="si">簡體</span></button></div>
   <div class="parallel-body">
     <div class="para-sec para-col-zh"><div class="zh-tr"><h2 id="_1">一、朋友問了一句</h2>
@@ -41,7 +41,10 @@
 <p>這篇手記記的就是這次選型的過程和結果。</p></div><div class="zh-si"><h2 id="_1">一、朋友問了一句</h2>
 <p>2026 年 11 月 6 日晚上，朋友發來一條語音，問我：現在 AI 工具都能幹活了，到底還有什麼區別？除了模型不一樣。是不是我自己的問題？我現在都不想折騰換工具了，可又怕錯過什麼？</p>
 <p>這個問題值得認真對待。它不是在問哪個工具更好，而是在問一種焦慮：工具換得越來越快，每一個都說自己能幹活，不換怕錯過，換了怕白折騰。我把這個問題交給了我的 AI 助手。它先給了三條回答：區別在記憶、工作流、治理，不在模型。然後我說，Grok Bot 最近也比較火，用不同的 Bot 來完成任務，讓它評估一下，和我們現在這套體系各有什麼優劣。再後來，範圍擴大到國內的 Work Buddy 和飛書豆包。它跑了一輪調研，回來做了四家對照。朋友的一句提問，變成了一次正式的選型。</p>
-<p>這篇手記記的就是這次選型的過程和結果。</p></div></div><div class="para-sec para-col-zh"><div class="zh-tr"><h2 id="_1">二、查了三家</h2>
+<p>這篇手記記的就是這次選型的過程和結果。</p></div></div><div class="para-sec-en para-col-en"><h2 id="i-a-friend-asked-one-thing">I. A friend asked one thing</h2>
+<p>On the night of November 6, 2026, a friend sent a voice message, asking me: now that AI tools can all do work, what is the real difference, besides the model? Is this my own problem? I no longer want to bother switching tools, but I am afraid of missing something.</p>
+<p>This question deserves serious treatment. It is not asking which tool is better; it is asking about a kind of anxiety: tools switch faster and faster, each claims it can do work, not switching risks missing out, switching risks wasted effort. I gave the question to my AI assistant. It first gave three answers: the difference is in memory, workflow, and governance, not in the model. Then I said, Grok Bot is quite popular lately; use different Bots to complete tasks, have it evaluate, and compare the strengths and weaknesses of each against our current system. Later the scope widened to Work Buddy and Feishu Doubao domestically. It ran a round of research, came back, and did a four-way comparison. One question from a friend became a formal tool selection.</p>
+<p>This note records the process and result of that selection.</p></div><div class="para-sec para-col-zh"><div class="zh-tr"><h2 id="_1">二、查了三家</h2>
 <h3 id="grok-bot">Grok Bot：一隊有名字的隊友</h3>
 <p>Grok Bot 是 xAI 的產品，2026 年 8 月 11 日上線早期測試版，和 Grok 聊天機器人不是同一個東西。它是一組有名字的 AI 隊友，在一臺共享的雲電腦上 24 小時幹活，登錄真實應用，Bot 之間可以互相傳活。</p>
 <p>它的分工方式是這樣的：你給每一項不同的工作創建一個 Bot，比如人才搜索、費用管理、漏洞復現。多個 Bot 並行跑，上面有一個總管協調。Bot 可以互相發消息、在群聊裡共享上下文、把活交給下一個 Bot。官方的例子是：銷售 Bot 更新客戶關係管理系統、起草跟進郵件；運營 Bot 給新員工辦入職、處理發票；工程 Bot 在產品界面裡復現一個漏洞、建單子，然後把修復交給調試 Bot。一個賬號大約可以有 50 個 Bot，一個群聊裡最多 6 個。</p>
@@ -77,7 +80,25 @@
 <p>豆包工作夥伴有自己的組織身份、權限和記憶，像同事一樣進羣聊，全隊共用一個。企業配置一次，全員共用，不用每人單獨設置。它在授權範圍內用文檔、表格、會議、日曆和業務系統做信息同步、文檔審閱、週報彙總和代碼分析，隨着工作進展主動推進，還會記住羣聊、文檔和會議，積累和複用團隊的技能和經驗。</p>
 <p>它的權限規矩很乾淨：「員工看不到的信息，Agent 也拿不到。」智能體的權限永遠等於使用者；個人數據和企業數據完全隔離；管理員像管人一樣管智能體，追蹤用量、設置用量上限、控制高消耗模型和場景。</p>
 <p>團隊版每月每人 198 元，或者每年每人 1988 元；企業用量包每年 9.9 萬到 99 萬元。發佈時還在定向共創，沒有全面開放。</p>
-<p>個人版豆包默認會把輸入用於模型訓練，可以退出；個人數據存在中國大陸。</p></div></div><div class="para-sec para-col-zh"><div class="zh-tr"><h2 id="_1">三、四家對照</h2>
+<p>個人版豆包默認會把輸入用於模型訓練，可以退出；個人數據存在中國大陸。</p></div></div><div class="para-sec-en para-col-en"><h2 id="ii-i-looked-into-three">II. I looked into three</h2>
+<h3 id="grok-bot-a-named-team-of-teammates">Grok Bot: a named team of teammates</h3>
+<p>Grok Bot is an xAI product; its early test version launched August 11, 2026. It is not the same thing as the Grok chatbot. It is a set of named AI teammates working 24 hours on a shared cloud computer, logging into real applications, with Bots able to hand work to one another.</p>
+<p>Its division of labor works like this: you create one Bot for each different kind of work — talent search, expense management, vulnerability reproduction. Multiple Bots run in parallel under a coordinating manager. Bots can message each other, share context in a group chat, and pass work to the next Bot. The official examples: a sales Bot updates the CRM and drafts follow-up emails; an ops Bot onboard a new hire and processes invoices; an engineering Bot reproduces a bug in the product UI, files a ticket, and hands the fix to a debugging Bot. One account can hold about 50 Bots; a group chat holds at most 6.</p>
+<p>The key point: all Bots share one cloud computer. The official documentation is explicit: all Bots use the same cloud computer, sharing its files, browser sessions, and application logins — so switching Bots needs no re-setup; and the computer belongs to your account, not to any one Bot. This is both why handoff works and the biggest security risk. The documentation carries a warning, in its original words: "Do not use separate Bots as a security boundary." A login one Bot holds, another may reach. Deleting a Bot deletes its files, conversations, memory and habits, but the shared computer's files and browser sessions may remain and must be cleaned up separately.</p>
+<p>Memory is persisted per Bot, but the official position is that it is "advisory" and goes stale. The documentation reminds: for important decisions do not rely on memory alone; check the current source. On August 20–21, 2026, some users' shared computer froze; every Bot on the account stopped at once; only a restart recovered it, and recent unsynchronized work may have been lost.</p>
+<p>On price, Grok Bot has no separate pricing; it is bundled in the X subscription. Entry is Premium at $30/month; above it Super at $100/month, Ultra at $200/month. Usage is a shared weekly pool with no published absolute quota. On November 1, 2026, Musk confirmed on X that usage had been tightened, the reason being that serving cost was unsustainable relative to revenue. The official has never published benchmark scores for Grok Bot, and there is no model selector — it picks the model per task and does not tell you which.</p>
+<h3 id="workbuddy-a-model-neutral-workbench">WorkBuddy: a model-neutral workbench</h3>
+<p>WorkBuddy is Tencent's desktop workbench, launched March 9, 2026, built by the CodeBuddy team. The approach: one sentence in, planning and decomposition, parallel dispatch to a specialist team, run in a local sandbox, and finally delivered as a finished draft.</p>
+<p>Its biggest feature is model neutrality: 14 built-in models from 5 vendors — Hunyuan, GLM, Kimi, MiniMax, DeepSeek — plus bring-your-own or connect a local deployment. Governance is another selling point: permissions in two tiers; the default tier is sandbox-constrained — cross-boundary access, writing sensitive paths, deleting files, running scripts, sensitive network operations all need confirmation; the full-access tier is the exception, and the official advice is to keep the default tier in normal use. There is also a skill scanner, single sign-on, audit logs; the enterprise edition has a private-cloud version.</p>
+<p>Price is by points. Free: 500 points/month; Standard: ¥99/month; Advanced: ¥199/month; Flagship: ¥999/month.</p>
+<p>"Local" does not mean the data never leaves the machine. Local file operations happen in an authorized working directory, but model processing may touch data fragments; database content is stored in the cloud; uploaded files go through Tencent's cloud-disk service; logs and metadata are retained for status, audit and product operation. Only a bring-your-own-model setup keeps content entirely off Tencent's side. Memory is on by default, extracting facts and preferences from conversations nightly; it can be viewed, edited, deleted, or turned off.</p>
+<p>Its weak points: no built-in browser or interface control — browser work depends on skills, not a core capability; and no independent quality benchmark.</p>
+<h3 id="feishu-doubao-work-partner-a-colleague-in-the-team">Feishu Doubao Work Partner: a colleague in the team</h3>
+<p>Doubao is ByteDance's consumer assistant, launched August 2023. Doubao Work launched August 25, 2026 as an independent brand; the personal edition is ¥68, ¥200, ¥500/month in three tiers. Feishu 8.0 was released September 15, 2026; the whole of Feishu was rebuilt for agents, the open feature points for agents rising from 247 to 767, and at the same time Doubao Work Partner was released, billed as the first domestic team agent.</p>
+<p>Doubao Work Partner has its own organizational identity, permissions and memory; it joins the group chat like a colleague, shared by the whole team. The enterprise configures once, everyone shares; no per-person setup. Within its authorized scope it uses documents, sheets, meetings, calendars and business systems for information sync, document review, weekly-report aggregation and code analysis; as work progresses it advances on its own, and it remembers group chats, documents and meetings, accumulating and reusing the team's skills and experience.</p>
+<p>Its permission rules are clean: "information an employee cannot see, the agent cannot get either." The agent's permissions are always equal to the user's; personal data and enterprise data are fully isolated; administrators manage the agent the way they manage a person — tracking usage, setting usage caps, controlling high-consumption models and scenarios.</p>
+<p>The team edition is ¥198/person/month, or ¥1,988/person/year; the enterprise usage package is ¥99,000 to ¥990,000 per year. At launch it was still in targeted co-creation, not broadly open.</p>
+<p>The personal edition uses inputs for model training by default; you can opt out; personal data is stored in mainland China.</p></div><div class="para-sec para-col-zh"><div class="zh-tr"><h2 id="_1">三、四家對照</h2>
 <p>把三家和我們自己的體系放在一起，按記憶、工作流、治理、隱私、價格、風險六項比，結果如下。</p>
 <div class="table-wrap"><table>
 <thead>
@@ -189,7 +210,63 @@
 <td>依賴本地單點；雲端是臨時的</td>
 </tr>
 </tbody>
-</table></div></div></div><div class="para-sec para-col-zh"><div class="zh-tr"><h2 id="_1">四、模型不是區別</h2>
+</table></div></div></div><div class="para-sec-en para-col-en"><h2 id="iii-four-way-comparison">III. Four-way comparison</h2>
+<p>Put the three against our own system, comparing across six dimensions — memory, workflow, governance, privacy, price, risk — the result is as follows.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Dimension</th>
+<th>Grok Bot</th>
+<th>WorkBuddy</th>
+<th>Feishu Doubao Work Partner</th>
+<th>Our system</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Division of labor</td>
+<td>Multiple named Bots in parallel on one shared cloud computer, a manager coordinating; Bots can message and hand off</td>
+<td>One sentence in, planning and decomposition, parallel dispatch to a specialist team, local-sandbox execution, delivered as a finished draft</td>
+<td>A team agent with its own organizational identity, permissions and memory, joining the group chat like a colleague</td>
+<td>Our own system: one person decides, AI assistants divide up the work</td>
+</tr>
+<tr>
+<td>Memory</td>
+<td>Per-Bot persistent memory, but officially "advisory" and goes stale</td>
+<td>Memory on by default, extracted nightly, viewable, editable, deletable</td>
+<td>Team-shared memory, not bound to one employee, kept in the team</td>
+<td>A self-built knowledge base, single source of truth, built up from real evidence</td>
+</tr>
+<tr>
+<td>Governance</td>
+<td>Official warning: do not use separate Bots as a security boundary; approval covers only the current action, not past side effects</td>
+<td>Two permission tiers (default / full access); skill scanner; SSO, audit; enterprise private-cloud</td>
+<td>What an employee cannot see, the agent cannot get; permissions always equal the user's; admins manage the agent like a person</td>
+<td>Several gates: before publishing it must pass review, have evidence, and get an explicit human sign-off</td>
+</tr>
+<tr>
+<td>Privacy</td>
+<td>Cloud, US-hosted; in privacy mode not used for training; OAuth tokens stay off the machine; enterprise tier only adds network control and audit logs</td>
+<td>"Local" ≠ data stays on the machine: model processing may touch fragments, cloud-disk storage, log retention; only bring-your-own-model keeps it fully off Tencent's side; China-first, no retention-period commitment</td>
+<td>Personal edition usable for training by default (opt-out); personal data in mainland China; enterprise data belongs to the organization</td>
+<td>Local-first; execution local, memory in your own knowledge base; privacy has a veto</td>
+</tr>
+<tr>
+<td>Price &amp; quota</td>
+<td>No separate price; X subscription Premium from $30/month (incl. Grok Bot); shared weekly usage pool, no published absolute quota; usage tightened (Musk, 2026-11-01)</td>
+<td>Free 500 points/month; Standard ¥99, Advanced ¥199, Flagship ¥999/month</td>
+<td>Personal ¥68/¥200/¥500/month; team ¥198/person/month or ¥1,988/person/year; enterprise package ¥99,000–¥990,000/year</td>
+<td>Free models as the base; exactly one paid service, no new paid items</td>
+</tr>
+<tr>
+<td>Structural risk</td>
+<td>Shared-computer single point of failure (2026-08-20/21 all Bots down); usage opaque and tightening; no independent quality benchmark</td>
+<td>No built-in browser/interface control (depends on skills); no independent quality benchmark; China-first</td>
+<td>Still in targeted co-creation at launch, not broadly open; no independent benchmark</td>
+<td>Depends on a local single point; the cloud is temporary</td>
+</tr>
+</tbody>
+</table></div></div><div class="para-sec para-col-zh"><div class="zh-tr"><h2 id="_1">四、模型不是區別</h2>
 <p>模型層已經基本商品化，可以替換。真正拉開差距的是記憶、工作流、治理，以及數據迴路、領域專長、智能體腳手架（記憶、工具路由、沙盒、權限、恢復、可觀測性）、機構上下文積累、信任與採購慣性。</p>
 <p>結果證據是冷峻的。MIT 的調查發現，約 95% 的企業生成式 AI 試點沒有可衡量的利潤影響。Gartner 預測，到 2027 年底，超過 40% 的智能體項目會被取消，原因是成本、不明確的價值和不足的風險控制。McKinsey 2026 年的調查裡，只有 6% 的企業認為 AI 貢獻了 5% 以上的息稅前利潤。</p>
 <p>選型應該看四件事：工作已經在哪、權限和治理是否匹配、真實用量下的成本、記憶和上下文能不能帶走——用一個真實工作流實測，而不是看基準分。</p>
@@ -197,13 +274,20 @@
 <p>模型層已經基本商品化，可以替換。真正拉開差距的是記憶、工作流、治理，以及數據迴路、領域專長、智能體腳手架（記憶、工具路由、沙盒、權限、恢復、可觀測性）、機構上下文積累、信任與採購慣性。</p>
 <p>結果證據是冷峻的。MIT 的調查發現，約 95% 的企業生成式 AI 試點沒有可衡量的利潤影響。Gartner 預測，到 2027 年底，超過 40% 的智能體項目會被取消，原因是成本、不明確的價值和不足的風險控制。McKinsey 2026 年的調查裏，只有 6% 的企業認爲 AI 貢獻了 5% 以上的息稅前利潤。</p>
 <p>選型應該看四件事：工作已經在哪、權限和治理是否匹配、真實用量下的成本、記憶和上下文能不能帶走——用一個真實工作流實測，而不是看基準分。</p>
-<p>更強的模型會抬升所有用它的工具，而切換成本是真實且在漲的：重新調教、重建集成和技能、重新採購、上下文流失。88% 的企業大模型支出集中在 3 家廠商手裏，模型特定的調優也在抬高切換成本。</p></div></div><div class="para-sec para-col-zh"><div class="zh-tr"><h2 id="_1">五、我們的選擇</h2>
+<p>更強的模型會抬升所有用它的工具，而切換成本是真實且在漲的：重新調教、重建集成和技能、重新採購、上下文流失。88% 的企業大模型支出集中在 3 家廠商手裏，模型特定的調優也在抬高切換成本。</p></div></div><div class="para-sec-en para-col-en"><h2 id="iv-the-model-is-not-the-difference">IV. The model is not the difference</h2>
+<p>The model layer is basically commoditized and replaceable. What actually opens the gap is memory, workflow, governance, plus the data loop, domain expertise, the agent scaffold (memory, tool routing, sandbox, permissions, recovery, observability), accumulated organizational context, and trust and procurement inertia.</p>
+<p>The evidence from outcomes is sobering. An MIT survey found about 95% of enterprise generative-AI pilots had no measurable profit impact. Gartner predicts that by the end of 2027, over 40% of agent projects will be cancelled, for cost, unclear value, and insufficient risk control. In McKinsey's 2026 survey, only 6% of firms thought AI contributed more than 5% of EBIT.</p>
+<p>A tool selection should look at four things: where the work already is, whether permissions and governance match, the cost under real usage, and whether memory and context can be carried with you — test with a real workflow, not by reading a benchmark score.</p>
+<p>A stronger model lifts every tool that uses it, while switching cost is real and rising: retraining, rebuilding integrations and skills, re-procurement, context loss. 88% of enterprise large-model spend is concentrated in three vendors, and model-specific tuning raises the switching cost further.</p></div><div class="para-sec para-col-zh"><div class="zh-tr"><h2 id="_1">五、我們的選擇</h2>
 <p>我們的護城河不在模型上，在知識庫記憶、任務的跟進、本地執行的安排。Grok Bot 的模型再好，沒有這些，對我們也是退步。所以這次選型的結論是不換。不是 Grok 不好，是我們的護城河不在模型上。</p>
 <p>選型的辦法是三問：真缺口還是「有了更好」？能不能改進現有流程解決？新工具驗屍過沒有？再加兩條底線：隱私一票否決，成本有約束。只有當工具在某個具體的事上明確掉鏈子時才值得換，為「可能錯過」而換，付的是學習、遷移、重建記憶的成本。</p>
 <p>朋友問的「是不是我自己的問題」，答案是一半是。通用工具不懂你的具體工作，這是工具的侷限；但「不想折騰」本身不是問題，是判斷——當你說不出具體缺口的時候，不換就是對的。</p></div><div class="zh-si"><h2 id="_1">五、我們的選擇</h2>
 <p>我們的護城河不在模型上，在知識庫記憶、任務的跟進、本地執行的安排。Grok Bot 的模型再好，沒有這些，對我們也是退步。所以這次選型的結論是不換。不是 Grok 不好，是我們的護城河不在模型上。</p>
 <p>選型的辦法是三問：真缺口還是「有了更好」？能不能改進現有流程解決？新工具驗屍過沒有？再加兩條底線：隱私一票否決，成本有約束。只有當工具在某個具體的事上明確掉鏈子時才值得換，爲「可能錯過」而換，付的是學習、遷移、重建記憶的成本。</p>
-<p>朋友問的「是不是我自己的問題」，答案是一半是。通用工具不懂你的具體工作，這是工具的侷限；但「不想折騰」本身不是問題，是判斷——當你說不出具體缺口的時候，不換就是對的。</p></div></div><div class="para-sec para-col-zh"><div class="zh-tr"><h2 id="_1">六、座標系</h2>
+<p>朋友問的「是不是我自己的問題」，答案是一半是。通用工具不懂你的具體工作，這是工具的侷限；但「不想折騰」本身不是問題，是判斷——當你說不出具體缺口的時候，不換就是對的。</p></div></div><div class="para-sec-en para-col-en"><h2 id="v-our-choice">V. Our choice</h2>
+<p>Our moat is not in the model; it is in the knowledge-base memory, the follow-through on tasks, and the local-execution setup. No matter how good Grok Bot's model is, without these it is a step back for us. So the conclusion of this selection is: do not switch. Not that Grok is bad, but that our moat is not in the model.</p>
+<p>The selection method is three questions: is it a real gap, or just "nice to have"? Can we fix the existing flow instead? Has the new tool survived a post-mortem? Plus two red lines: privacy has a veto; cost is bounded. Only when a tool clearly fails on a specific job is it worth switching; switching to avoid "missing out" costs the learning, migration, and rebuilding of memory.</p>
+<p>The friend's question "is this my own problem?" — half yes. A general tool does not understand your specific work; that is the tool's limit. But "not wanting to bother" is itself not a problem, it is a judgment — when you cannot name the specific gap, not switching is right.</p></div><div class="para-sec para-col-zh"><div class="zh-tr"><h2 id="_1">六、座標系</h2>
 <p>這次選型給出的座標系是：判斷一個工具，不要看它用的模型，看它周圍的系統。模型會換，記憶、工作流、治理留下來。借得好，是本事；借什麼，反而是其次。</p>
 <p>這個座標系不只適用於 AI 工具。任何工具的選擇都一樣：看它能不能接進你已有的工作，看它的權限和治理配不配你的規矩，看它真實用量下的成本，看你的記憶和上下文能不能帶走。模型、功能、價格表都是明面上的，真正決定值不值得換的，是那些看不見的東西：你攢下來的上下文、你定下來的規矩、你跑通的工作流。</p>
 <p>借的反面是追。追新工具，是把判斷交給廠商的發佈節奏；借得好，是把判斷留在自己手裡。工具是借來的，判斷是自己的。</p>
@@ -255,7 +339,33 @@
 <li>傳遞損耗分析：英文 "unsustainably high relative to revenue" 直譯是「相對收入而言高得不可持續」；中文譯文「服務成本相對收入高得不可持續」意思一致，無損耗。這句話是馬斯克在 X 上回複用戶時說的，不是正式公告，但隨後多家媒體報道確認了用量收緊的事實。</li>
 </ol>
 <p>本文由 AI 輔助寫作。素材、結構與觀點來自作者，文字由 AI 起草、作者改定。</p>
-<hr /></div></div>
+<hr /></div></div><div class="para-sec-en para-col-en"><h2 id="vi-the-frame-of-reference">VI. The frame of reference</h2>
+<p>The frame of reference this selection gives: to judge a tool, do not look at the model it uses; look at the system around it. The model will change; memory, workflow, and governance stay. Borrowing well is a skill; what you borrow is secondary.</p>
+<p>This frame of reference is not just for AI tools. Any tool choice is the same: can it plug into work you already have, do its permissions and governance fit your rules, what is its cost under real usage, and can you carry your memory and context with you. Models, features, and price lists are all on the surface; what actually decides whether it is worth switching is what you cannot see: the context you have accumulated, the rules you have set, the workflow you have made run.</p>
+<p>The opposite of borrowing is chasing. Chasing new tools hands your judgment to a vendor's release cadence; borrowing well keeps the judgment in your own hands. The tool is borrowed; the judgment is your own.</p>
+<hr />
+<p><strong>Sources</strong>
+- Grok Bot official docs (docs.x.ai/grok-bot): launch date, shared cloud computer, security-boundary warning, advisory memory, usage tightening (Musk confirmed 2026-11-01).
+- Tencent WorkBuddy official site (workbuddy.cn): launch date, 14 models, 5 vendors, pricing.
+- Feishu 8.0 and Doubao Work Partner release (2026-09-15): team agent, permission rules, pricing.
+- MIT NANDA, Gartner, McKinsey 2026: share of pilots with no profit impact, project-cancellation forecast, EBIT-contribution share.</p>
+<p><strong>The three-piece source set</strong></p>
+<ol>
+<li>The Grok Bot security-boundary warning</li>
+<li>Chinese quotation: "Do not use separate Bots as a security boundary."</li>
+<li>English original: "Do not use separate Bots as a security boundary." (docs.x.ai/grok-bot/security)</li>
+<li>
+<p>Transmission loss analysis: the English original is an imperative, direct in tone; the Chinese translation keeps the imperative, with no loss of meaning. Notably, this sentence is in the official security documentation, not marketing material — xAI itself acknowledges the shared-computer boundary problem.</p>
+</li>
+<li>
+<p>Musk on the Grok Bot usage tightening</p>
+</li>
+<li>Chinese quotation: "Grok Bot's serving cost is unsustainably high relative to revenue."</li>
+<li>English original: "The cost of serving Grok Bot was unsustainably high relative to revenue." (Elon Musk, X, 2026-11-01)</li>
+<li>Transmission loss analysis: the English "unsustainably high relative to revenue" translates directly to "relatively, high to the point of being unsustainable"; the Chinese "the serving cost is unsustainably high relative to revenue" is consistent in meaning, no loss. This line was said by Musk on X in reply to a user, not a formal announcement, but subsequent media coverage confirmed the fact of the usage tightening.</li>
+</ol>
+<hr />
+<p><strong>Related long-form</strong>: 《The Largest Cognitive Divide of the AI Age》 (to be published).</p></div>
   </div>
 
   
