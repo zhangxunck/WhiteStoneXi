@@ -903,6 +903,17 @@ for md_path in md_files:
                           f'<div class="zh-si">{si}</div></div>')
         if has_en:
             para_cells.append(f'<div class="para-sec-en para-col-en">{_md_html(e)}</div>')
+
+    # 0-## 无 H2 章节的整篇并排兜底：中文源无 ## 时英文全落 en_pream、
+    # para_cells 为空 → 英文/对照页签空白。整篇(中/英各一)作单格并排，
+    # 并停用全宽导语 card_html 以免中文重复渲染。仅「0-## + 有英文」时触发。
+    if has_en and not cn_secs and not en_secs:
+        _c0 = _md_html(cn_pream)
+        _t0 = _trad_keep_attrs(_c0) if _c0 else ""
+        para_cells.append(f'<div class="para-sec para-col-zh"><div class="zh-tr">{_t0}</div>'
+                          f'<div class="zh-si">{_c0}</div></div>')
+        para_cells.append(f'<div class="para-sec-en para-col-en">{_md_html(en_pream)}</div>')
+        card_html = ""
     toolbar_html = (
         '<div class="para-toolbar">'
         '<button class="para-toggle" type="button">'
